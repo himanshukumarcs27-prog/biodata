@@ -100,7 +100,7 @@ export default function App() {
           <a href="#education">Education</a>
           <a href="#family">Family</a>
           <a href="#contact">Contact</a>
-          <a href="/photos.html">Photo</a>
+          <a href="/photos.html">Photos</a>
         </nav>
 
         <a
@@ -138,23 +138,25 @@ export default function App() {
 
 <span className='cont'>I am creating this profile on behalf of my younger sister. She is a grounded, ambitious, 
 and well-educated individual who seamlessly balances modern aspirations with strong family values.
- She completed her B.Tech in Electrical Engineering from a Bihar Government Engineering College in 2024.
-  During her graduation and afterward, 
-  she stayed in Patna to prepare for the Bihar Public Service Commission (BPSC) exam through Perfection IAS.
-   Currently, she is based in Delhi to further enhance her knowledge and preparation in the civil services domain.
+She completed her B.Tech in Electrical Engineering from a Bihar Government Engineering College in 2024.
+During her graduation and afterward, 
+she stayed in Patna to prepare for the Bihar Public Service Commission (BPSC) exam through Perfection IAS.
+Currently, she is based in Delhi to further enhance her knowledge and preparation in the civil services domain.
 </span>
 <h5 className='cont-head'>Family Background</h5>
 <span className='cont'>
 We belong to a close-knit, well-educated, and respectable family with strong moral values:
+<br />
+<br />
 <ul>
 <li>Father: Shri Rajeshwar Singh (passed away in June 2020)</li>
-
+  <br />
 <li> Mother: Homemaker, who is the pillar of strength for our family</li>
-
+ <br />
 <li>Elder Brother (Myself): B.Tech in Civil Engineering from NIT Jamshedpur; currently working as a Senior Lecturer (JEE Physics) at Allen Career Institute</li>
-
+ <br />
 <li> Younger Sister 1: Serving in the Bihar Industrial Security Force (BISF) under the Bihar Police Department, while simultaneously preparing for BPSC</li>
-
+ <br />
 <li>Younger Sister 2: Preparing for UPSC after completing her coaching from Drishti IAS, Karol Bagh, New Delhi</li> 
 </ul>
 </span>
