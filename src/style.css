@@ -1,7 +1,8 @@
+@import "tailwindcss";
 * { box-sizing: border-box; }
 :root {
-  --bg: #030819;
-  --panel: #080f23;
+  --bg: #e76114db;
+  --panel: #0345fa;
   --text: #f7f8fc;
   --muted: #a7b1c4;
   --blue: #2164f5;
@@ -32,17 +33,33 @@ a { color: inherit; text-decoration: none; }
   display: grid; grid-template-columns: 1.3fr .8fr; align-items: center; gap: 70px;
 }
 .hero-content { max-width: 760px; }
-.eyebrow { color: #9aa8c2; font-size: 14px; margin: 0 0 25px; letter-spacing: .7px; }
-.hello { color: #347aff; font-size: 21px; font-weight: 600; margin: 0 0 25px; }
-.hero h1 { font-size: clamp(50px, 5vw, 83px); line-height: 1.05; letter-spacing: -3px; margin: 0 0 28px; font-weight: 800; }
-.hero h2 { font-size: 32px; margin: 0 0 25px; font-weight: 600; }
+.cont{
+  color: #075e38;
+}
+.cont-head{
+  color: #160142;
+  font-weight: bold;
+}
+.ganesh{
+    height: 95px;
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
+.eyebrow { color: #032566; font-size: 14px; margin: 0 0 25px; letter-spacing: .7px;font-size: larger; font-weight: bold; text-align:center }
+.hello { color: #15033d; font-size: 21px; font-weight: 600; margin: 0 0 25px;text-align: center; }
+.hero h1 { font-size: clamp(50px, 5vw, 83px); line-height: 1.05; letter-spacing: -3px;  font-weight: 800; }
+.hero h2 { font-size: 26px; margin: 0 0 25px; font-weight: 600;margin-left: 20px; }
 .intro { max-width: 690px; color: var(--muted); font-size: 19px; line-height: 1.7; margin: 0 0 32px; }
 .hero-actions { display: flex; gap: 18px; }
 .primary-button, .outline-button { min-height: 58px; min-width: 165px; font-size: 16px; }
 .outline-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #30394c; border-radius: 11px; padding: 14px 25px; font-weight: 600; transition: background .2s; }
 .outline-button:hover { background: #10182b; }
 .hero-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
-.hero-tags span { color: #a9b4c8; border: 1px solid #202b43; border-radius: 24px; padding: 7px 13px; font-size: 13px; }
+.hero-tags span { color: #010919; border: 1px solid #202b43; border-radius: 24px; padding: 7px 13px; font-size: 13px; }
 .hero-image-wrap { display: flex; flex-direction: column; align-items: center; }
 .profile-photo { width: min(100%, 455px); aspect-ratio: 1; border-radius: 50%; background: #f1f2f5; border: 2px solid #203963; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center; }
 .profile-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }

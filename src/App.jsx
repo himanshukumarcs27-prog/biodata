@@ -7,11 +7,12 @@ import {
   Phone,
   Mail,
   MapPin,
-  MessageCircle
+  MessageCircle,
+  List
 } from 'lucide-react';
 
 const phoneNumber = '919376220919';
-const emailAddress = 'sutosh.nit@gmail.com';
+const emailAddress = 'sutosh.sps@gmail.com';
 
 const personal = [
   ['Name', 'Sudikshee Aranna'],
@@ -43,7 +44,8 @@ const family = [
 ];
 
 const contact = [
-  ['Mobile', '+91 9376220919'],
+  ['Sutosh(Brother)', '+91 9376220919 '],
+  ['Pintu(Mama)',"+91 7979723306"],
   ['Email', emailAddress],
   ['Address', 'B-178, Birla Colony, Patna'],
 ];
@@ -98,6 +100,7 @@ export default function App() {
           <a href="#education">Education</a>
           <a href="#family">Family</a>
           <a href="#contact">Contact</a>
+          <a href="/photos.html">Photo</a>
         </nav>
 
         <a
@@ -111,26 +114,58 @@ export default function App() {
       </header>
 
       <main>
-
-        <section className="hero" id="home">
-
-          <div className="hero-content">
+            <div className="header">
+              <img className='ganesh' src="/ganesha.png" alt="ganesh" />
             <p className="eyebrow">
               || Om Shree Ganeshaya Namah ||
             </p>
 
             <p className="hello">Matrimonial Biodata</p>
+          </div>
 
-            <h1>
-              Sudikshee <span>Aranna</span>
+        <section className="hero" id="home">
+    
+          <div className="hero-content">
+            <h1 className='mb-0 pb-0'>
+              Sudikshee Aranna <br />
             </h1>
+           
 
-            <h2>Student · Preparing for BPSC</h2>
+            <h2 className='mt-0 pt-0'>(Student . Preparing for BPSC)</h2>
 
             <p className="intro">
-              A brief introduction to my personal, educational, and
-              family background. I value family, education, and
-              tradition, and look forward to a happy future.
+              <h5 className='cont-head'>About My Sister</h5>
+
+<span className='cont'>I am creating this profile on behalf of my younger sister. She is a grounded, ambitious, 
+and well-educated individual who seamlessly balances modern aspirations with strong family values.
+ She completed her B.Tech in Electrical Engineering from a Bihar Government Engineering College in 2024.
+  During her graduation and afterward, 
+  she stayed in Patna to prepare for the Bihar Public Service Commission (BPSC) exam through Perfection IAS.
+   Currently, she is based in Delhi to further enhance her knowledge and preparation in the civil services domain.
+</span>
+<h5 className='cont-head'>Family Background</h5>
+<span className='cont'>
+We belong to a close-knit, well-educated, and respectable family with strong moral values:
+<ul>
+<li>Father: Shri Rajeshwar Singh (passed away in June 2020)</li>
+
+<li> Mother: Homemaker, who is the pillar of strength for our family</li>
+
+<li>Elder Brother (Myself): B.Tech in Civil Engineering from NIT Jamshedpur; currently working as a Senior Lecturer (JEE Physics) at Allen Career Institute</li>
+
+<li> Younger Sister 1: Serving in the Bihar Industrial Security Force (BISF) under the Bihar Police Department, while simultaneously preparing for BPSC</li>
+
+<li>Younger Sister 2: Preparing for UPSC after completing her coaching from Drishti IAS, Karol Bagh, New Delhi</li> 
+</ul>
+</span>
+<h5 className='cont-head'>Partner Preference</h5>
+
+<span className='cont'>We are looking for a well-educated, understanding, 
+  and professionally settled life partner from a good family background who respects her ambitions
+   and values mutual growth and family harmony.
+   </span>
+
+             
             </p>
 
             <div className="hero-actions">
@@ -208,7 +243,7 @@ export default function App() {
 
       <footer>
 
-        <h3>Get in Touch</h3>
+        <h3 className='text-amber-50'>Get in Touch</h3>
 
         <div className="footer-contact">
 
@@ -232,16 +267,18 @@ export default function App() {
             Chat on WhatsApp
           </a>
 
-          <span>
+          <span >
             <MapPin size={18} />
-            B-178, Birla Colony, Patna
+            <span className='text-2xl font-bold text-indigo-950'>B-178, Birla Colony, Patna</span>
           </span>
 
         </div>
 
         <p>With best wishes for a happy future…</p>
 
-        <small>|| Om Shree Ganeshaya Namah ||</small>
+        <p className="eyebrow">
+              || Om Shree Ganeshaya Namah ||
+            </p>
 
       </footer>
 

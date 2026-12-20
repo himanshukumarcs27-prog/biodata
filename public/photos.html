@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Photo Gallery</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 35px;
+            color: #1e293b;
+            font-size: 36px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+    .card img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    background: #f1f5f9;
+}
+
+        .card:hover img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h2 {
+            color: #0f172a;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .card-content p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="../public/image1.jpeg" alt="Nature">
+            <div class="card-content">
+                <h2>Solo</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../public/image2.jpeg" alt="Nature">
+            <div class="card-content">
+                <h2>Solo</h2>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../public/image3.jpeg" alt="Nature">
+            <div class="card-content">
+                <h2>Solo</h2>
+            </div>
+            
+        </div>
+                <div class="card">
+            <img src="../public/image4.jpeg" alt="Nature">
+            <div class="card-content">
+                <h2>Solo</h2>
+            </div>
+            </div>
+            <div class="card">
+            <img src="../public/image5.jpeg" alt="Nature">
+            <div class="card-content">
+                <h2>With family</h2>
+            </div>
+            </div>
+          <div class="card">
+            <img src="../public/image6.jpeg" alt="Nature">
+            <div class="card-content">
+                <h2>With family</h2>
+            </div>
+            </div>
+            <div class="card">
+            <img src="../public/image6.jpeg" alt="Nature">
+            <div class="card-content">
+                <h2>With family</h2>
+            </div>
+            </div>
+    </div>
+
+</body>
+</html>
